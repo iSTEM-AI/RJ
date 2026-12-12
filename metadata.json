@@ -1,0 +1,6 @@
+{
+  "name": "The Real Juggle",
+  "description": "A 3D physics-based freestyle soccer juggling game with direct foot control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
