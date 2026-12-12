@@ -167,7 +167,7 @@ export function JuggleViewport({
     renderer.toneMappingExposure = 0.98;
     renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 2));
     renderer.shadowMap.enabled = !isSoftwareGl;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
 
     const rect = container.getBoundingClientRect();
     const initW = Math.max(1, rect.width || window.innerWidth);
